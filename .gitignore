@@ -1,0 +1,49 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.tmp
+
+# --- Virtual environment ---
+.venv/
+env/
+venv/
+
+# --- Model files ---
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# --- Data ---
+data/
+datasets/
+*.csv
+*.json
+*.zip
+*.tar
+*.gz
+
+# --- Results / Output ---
+results/
+results photo/
+*.png
+*.jpg
+*.jpeg
+
+# --- System / IDE files ---
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# --- Docs and miscellaneous ---
+*.pdf
+*.docx
+*.doc
+Assignment #2 Federated Learning.pdf
+!Federated learning .docx
+
